@@ -5,8 +5,8 @@ edition = "2024"
 rust-version = "1.100"
 authors = ["Joseph Quinn <quinn.josephr@proton.me>"]
 license = "Apache-2.0"
-repository = "https://github.com/quinnjr/armature-collab"
-homepage = "https://quinnjr.github.io/armature"
+repository = "https://github.com/armature-framework/armature-collab"
+homepage = "https://armature-framework.github.io/armature"
 description = "Real-time collaboration with CRDTs and Operational Transformation for Armature framework"
 keywords = ["crdt", "collaboration", "real-time", "ot", "sync"]
 categories = ["data-structures", "web-programming"]
@@ -19,7 +19,7 @@ thiserror = "2.0"
 uuid = { version = "1.26", features = ["v4", "serde"] }
 time = { version = "0.3.47", features = ["parsing"] }
 dashmap = "6.2"
-parking_lot = "0.12"
+parking_lot = "0.13"
 
 [features]
 default = ["text"]
